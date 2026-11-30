@@ -1,0 +1,23 @@
+{
+  "name": "plumbline",
+  "version": "0.1.0",
+  "description": "A parametric 2D CAD sketcher and mechanism lab with its own geometric constraint solver",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc --noEmit && node --test \"tests/*.test.ts\"",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5281 --strictPort",
+    "test:browser": "node scripts/browser.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "playwright": "1.65.0",
+    "typescript": "5.9.3",
+    "vite": "7.1.0"
+  }
+}
